@@ -5,15 +5,15 @@ The **BlossomCraft Item Database** mod is a client-side visual companion for Min
 ---
 
 ### 📖 Documentation Directory
-* **[[Installation & Requirements]]** — Prerequisites, Fabric setup, and installation steps.
-* **[[Controls & Navigation]]** — Comprehensive keybind, mouse shortcut, and gesture guide.
-* **[[Features & Interface]]** — Breakdown of Crates, Misc items, Tags, and the Collection Tracker.
-* **[[Troubleshooting & Cache]]** — How texture caching works and solutions to common issues.
+- **[[Installation & Requirements]]** — Prerequisites, Fabric setup, and installation steps.
+- **[[Controls & Navigation]]** — Comprehensive keybind, command, mouse shortcut, and gesture guide.
+- **[[Features & Interface]]** — Breakdown of Crates, Wishlist highlights, Crate roll alerts, and Collection Tracking.
+- **[[Troubleshooting & Cache]]** — How texture caching works, update alerts, and solutions to common issues.
 
 ---
 
 ### 📦 Quick Info
-* **Minecraft Version**: 26.1.2
-* **Fabric Loader**: >= 0.19.5
-* **Java**: >= 25
-* **Primary Keybind**: `O` (Rebindable under Options > Controls > Key Binds)
+- **Minecraft Version**: 26.1.2
+- **Fabric Loader**: >= 0.19.5
+- **Java**: >= 25
+- **Primary Commands & Keybinds**: `/idb` or `O` (Rebindable under Options > Controls > Key Binds)
