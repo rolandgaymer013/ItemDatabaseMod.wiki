@@ -1,6 +1,14 @@
 # Controls & Navigation
 
-The Item Database interface supports full keyboard navigation, drag repositioning, and dynamic scaling.
+The Item Database interface supports chat commands, full keyboard navigation, drag repositioning, and dynamic scaling.
+
+### 💬 Chat Commands
+
+| Command | Description |
+| :--- | :--- |
+| `/idb` | Opens the Item Database interface directly from chat. |
+
+---
 
 ### 🎮 Keyboard & Mouse Shortcuts
 
@@ -14,8 +22,8 @@ The Item Database interface supports full keyboard navigation, drag repositionin
 | **Reset Card Position** | `R` | Resets card offset to center screen and restores default 1.0x scale. |
 | **Adjust Scale** | `Ctrl + Mouse Wheel` | Smoothly scales the card between 0.6x and 1.5x zoom. |
 | **Reposition Card** | `Left-Click Drag` | Click anywhere on the card background to drag it across the screen. |
-| **Scroll Viewport** | `Mouse Wheel` | Scrolls through lore lines or through drawer navigation lists. |
-| **Close Search** | `Escape` | Clears focus from the drawer search box. |
+| **Scroll Viewport** | `Mouse Wheel` | Scrolls through lore descriptions or through drawer navigation lists. |
+| **Close Search** | `Escape` | Clears focus from the drawer search box or exits the screen. |
 
 ---
 
