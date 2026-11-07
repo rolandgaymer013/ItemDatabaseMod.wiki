@@ -74,6 +74,9 @@ The Owned view isolates items already recorded in your collection to review pers
 ---
 
 ### 7. Wishlist Container Highlighting
+
+<img width="362" height="262" alt="7" src="https://github.com/user-attachments/assets/a0639cf1-bcdf-437b-b10c-eae66ca31e84" />
+
 Never overlook target items when browsing chests, inventories, or the Auction House (`/ah`):
 - **Pulsing Gold Aura**: Wishlisted items feature a dynamic breathing gold background.
 - **Double Border**: A high-contrast outline frames the slot to separate it clearly from default GUI slots.
