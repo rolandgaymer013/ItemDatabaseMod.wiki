@@ -14,5 +14,6 @@
 * [Admin Overview](Admin-Screens-&-Upload-Tools)
   * [[Add Item|Admin:-Add-Item]]
   * [[Item List|Admin:-Item-List]]
+  * [[Manage Item Order|Admin:-Manage-Item-Order]]
   * [[Manage Crates|Admin:-Manage-Crates]]
   * Missing Images
