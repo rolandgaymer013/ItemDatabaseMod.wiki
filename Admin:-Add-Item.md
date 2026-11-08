@@ -1,6 +1,6 @@
 # Admin Dashboard — Add Item Screen
 
-<img width="1280" height="814" alt="Add Item" src="https://github.com/user-attachments/assets/75f1125b-b57f-4911-ae73-05f18ac3229b" />
+<img src="https://github.com/user-attachments/assets/75f1125b-b57f-4911-ae73-05f18ac3229b" alt="Add Item" style="max-width: 100%; height: auto;" />
 
 The **Add Item** screen provides staff with a direct in-game interface to register new items into the BlossomCraft Item Database via the backend API, bypassing manual database edits or SQL scripting.
 
