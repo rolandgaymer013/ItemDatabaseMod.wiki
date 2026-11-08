@@ -19,6 +19,7 @@
 
 ### Staff & Admin Tools
 * [Admin Overview](Admin-Screens-&-Upload-Tools)
+  * [[Container Batch Scanner|Admin:-Container-Batch-Scanner]]
   * [[Add Item|Admin:-Add-Item]]
   * [[Item List|Admin:-Item-List]]
   * [[Manage Item Order|Admin:-Manage-Item-Order]]
