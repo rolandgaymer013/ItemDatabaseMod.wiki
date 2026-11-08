@@ -11,7 +11,7 @@ The **BlossomCraft Item Database** mod is a client-side visual companion for Min
 * **[[Controls & Navigation|Controls-&-Navigation]]** — Comprehensive keybind, command, mouse shortcut, and gesture guide.
 * **[[Features & Interface|Features-&-Interface]]** — Visual overview of all player-facing UI components:
   * [[Item Display Card|Feature:-Item-Display-Card]] — Sprite rendering, hex color gradients, lore parsing, and stats.
-  * [[Navigation Drawer|Feature:-Navigation-Drawer]] — Slide-out directory (`C` key) for seasonal, side, and misc crates.
+  * [[Navigation Drawer|Feature: Slide‐out Navigation Drawer]] — Slide-out directory (`C` key) for seasonal, side, and misc crates.
   * [[Misc & Custom Sets|Feature:-Misc-&-Custom-Sets]] — Vouchers, cosmetics, event prizes, and furniture pools.
   * [[Functional Tag Browser|Feature:-Functional-Tag-Browser]] — Tool, weapon, and equipment search across all crates.
   * [[Collection & Wishlist Tracker|Feature:-Collection-&-Wishlist-Tracker]] — Completion meters, crate tallies, and owned item logs.
