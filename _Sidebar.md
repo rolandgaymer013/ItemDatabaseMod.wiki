@@ -6,6 +6,12 @@
 * [Installation & Requirements](Installation-&-Requirements)
 * [Controls & Navigation](Controls-&-Navigation)
 * [Features & Interface](Features-&-Interface)
+  * [[Item Display Card|Feature:-Item-Display-Card]]
+  * [[Navigation Drawer|Feature:-Navigation-Drawer]]
+  * [[Misc & Custom Sets|Feature:-Misc-&-Custom-Sets]]
+  * [[Functional Tag Browser|Feature:-Functional-Tag-Browser]]
+  * [[Collection & Wishlist Tracker|Feature:-Collection-&-Wishlist-Tracker]]
+  * [[Wishlist Highlights & Alerts|Feature:-Wishlist-Highlights-&-Alerts]]
 * [Troubleshooting & Cache](Troubleshooting-&-Cache)
 
 ---
