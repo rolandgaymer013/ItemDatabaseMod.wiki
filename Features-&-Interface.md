@@ -1,7 +1,7 @@
 # Features & Interface
 
 ### 1. Item Display Card
-<img width="726" height="437" alt="1" src="https://github.com/user-attachments/assets/52a676ff-5ec6-41f3-819b-1f4e089328da" />
+<img src="https://github.com/user-attachments/assets/52a676ff-5ec6-41f3-819b-1f4e089328da" alt="1" style="max-width: 100%; height: auto;"/>
 
 - **Sprite Renderer**: Renders custom textures, static 3D exports, and multi-frame animated GIFs centered inside an illuminated artwork frame.
 - **Per-Character Gradients**: Renders authentic hex-color gradients across item names and lore components extracted from server NBT data.
@@ -11,7 +11,7 @@
 ---
 
 ### 2. Slide-out Navigation Drawer (`C`)
-<img width="1183" height="437" alt="2" src="https://github.com/user-attachments/assets/94c477c5-8c6a-4f30-b141-18f52de67ce3" />
+<img src="https://github.com/user-attachments/assets/94c477c5-8c6a-4f30-b141-18f52de67ce3" alt="2" style="max-width: 100%; height: auto;"/>
 
 The left drawer provides four distinct exploration views:
 - **Crates Tab**: Organizes items into `Seasonal`, `Side`, and `Misc` crates with drop chances and item counts.
@@ -23,7 +23,7 @@ The left drawer provides four distinct exploration views:
 
 ### 3. Misc Collections & Custom Sets
 
-<img width="1187" height="430" alt="3" src="https://github.com/user-attachments/assets/f87f65e8-d251-4b42-b8f6-bbd7218e673e" />
+<img src="https://github.com/user-attachments/assets/f87f65e8-d251-4b42-b8f6-bbd7218e673e" alt="3" style="max-width: 100%; height: auto;"/>
 
 The Misc tab organizes all non-crate collectibles across the server into dedicated sub-categories:   
 - **Category Sub-tabs**: Quickly switch between Unsorted, Voucher, Event, and Furniture to locate specific set releases.
@@ -35,7 +35,7 @@ The Misc tab organizes all non-crate collectibles across the server into dedicat
 
 ### 4. Functional Tag Browser
 
-<img width="1178" height="432" alt="4" src="https://github.com/user-attachments/assets/146622cd-8666-4271-a032-a764d1a5d52e" />
+<img src="https://github.com/user-attachments/assets/146622cd-8666-4271-a032-a764d1a5d52e" alt="4" style="max-width: 100%; height: auto;"/>
 
 The Tags tab lets you explore the entire server item catalog by functional item type rather than release season:
 - **Category Carousel**: Use the arrow selectors to switch between major equipment classifications such as Tools, Weapons, Armor, and utility items.
@@ -47,7 +47,7 @@ The Tags tab lets you explore the entire server item catalog by functional item 
 
 ### 5. Personal Collection & Wishlist Tracker
 
-<img width="1190" height="459" alt="5" src="https://github.com/user-attachments/assets/c80bf213-15ee-4545-bdce-0fb9f7df8a77" />
+<img src="https://github.com/user-attachments/assets/c80bf213-15ee-4545-bdce-0fb9f7df8a77" alt="5" style="max-width: 100%; height: auto;"/>
 
 The Collect tab provides an integrated checklist to track your catalog completion and manage your personal wishlist:
 
@@ -63,7 +63,7 @@ The Collect tab provides an integrated checklist to track your catalog completio
 
 ### 6. Owned Items View
 
-<img width="1195" height="438" alt="6" src="https://github.com/user-attachments/assets/c1cedc2b-b93c-4f44-86e2-d3b2a0bc83c5" />
+<img src="https://github.com/user-attachments/assets/c1cedc2b-b93c-4f44-86e2-d3b2a0bc83c5" alt="6" style="max-width: 100%; height: auto;"/>
 
 The Owned view isolates items already recorded in your collection to review personal gear and crate achievements:
 - **Filtered Catalog**: Restricts the navigation tree to display only crates and categories where you possess at least one item.
@@ -75,7 +75,7 @@ The Owned view isolates items already recorded in your collection to review pers
 
 ### 7. Wishlist Container Highlighting
 
-<img width="362" height="262" alt="7" src="https://github.com/user-attachments/assets/a0639cf1-bcdf-437b-b10c-eae66ca31e84" />
+<img src="https://github.com/user-attachments/assets/a0639cf1-bcdf-437b-b10c-eae66ca31e84" alt="7" style="max-width: 100%; height: auto;"/>
 
 Never overlook target items when browsing chests, inventories, or the Auction House (`/ah`):
 - **Pulsing Gold Aura**: Wishlisted items feature a dynamic breathing gold background.
