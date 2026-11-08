@@ -11,6 +11,7 @@
   * [[Misc & Custom Sets|Feature:-Misc-&-Custom-Sets]]
   * [[Functional Tag Browser|Feature:-Functional-Tag-Browser]]
   * [[Collection & Wishlist Tracker|Feature:-Collection-&-Wishlist-Tracker]]
+  * [[Container Auto-Collection|Feature:-Container-Auto-Collection]]
   * [[Wishlist Highlights & Alerts|Feature:-Wishlist-Highlights-&-Alerts]]
 * [Troubleshooting & Cache](Troubleshooting-&-Cache)
 
