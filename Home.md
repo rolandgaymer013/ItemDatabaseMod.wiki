@@ -1,3 +1,7 @@
+<p align="center">
+<img alt="BlossomCraft_" src="https://github.com/user-attachments/assets/98ce1ad3-4328-432f-9005-d64f4b933474" width="550" style="max-width: 100%; height: auto;"/>
+</p>
+
 # Welcome to the BlossomCraft Item Database Wiki
 
 The **BlossomCraft Item Database** mod is a client-side visual companion for Minecraft that lets players inspect custom server items, drop chances, animated sprites, lore, and collection progress in real time.
