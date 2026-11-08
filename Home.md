@@ -31,6 +31,7 @@ The **BlossomCraft Item Database** mod is a client-side visual companion for Min
   * [[Manage Crates|Admin:-Manage-Crates]] — Configure crate definitions, release dates, types, and tags.
   * [[Set Management|Admin:-Set-Management]] — Define collection sets, member item IDs, and full-set bonus perks.
   * [[Missing Images|Admin:-Missing-Images]] — Audit items lacking web textures and upload missing sprites directly.
+  * [[Container Batch Scanner|Admin:-Container-Batch-Scanner]] — Direct chest/shulker container parsing and bulk crate staging tool.
 
 ---
 
