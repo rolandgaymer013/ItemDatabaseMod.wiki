@@ -1,5 +1,7 @@
 # Admin Dashboard — Item List Screen
 
+<img width="1280" height="820" alt="Item List" src="https://github.com/user-attachments/assets/f33ec4af-bdc9-4e04-87cd-a7e2d1ea416e" />
+
 The **Item List** screen provides staff with a searchable, paginated registry of all items currently cataloged in the BlossomCraft Item Database. It allows administrators to review metadata, verify image associations, and launch edit dialogues.
 
 ---
