@@ -12,7 +12,7 @@
 
 ### Staff & Admin Tools
 * [Admin Overview](Admin-Screens-&-Upload-Tools)
-  * [Add Item](Admin:-Add-Item)
+  * [[Add Item|Admin:-Add-Item]]
   * Item List
   * Manage Crates
   * Missing Images
