@@ -13,6 +13,7 @@
   * [[Collection & Wishlist Tracker|Feature:-Collection-&-Wishlist-Tracker]]
   * [[Container Auto-Collection|Feature: Container Auto‐Collection]]
   * [[Wishlist Highlights & Alerts|Feature:-Wishlist-Highlights-&-Alerts]]
+  * [[Fitting Room|Feature: Fitting Room]]
 * [Troubleshooting & Cache](Troubleshooting-&-Cache)
 
 ---
