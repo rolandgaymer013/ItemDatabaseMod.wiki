@@ -7,14 +7,14 @@
 * [Controls & Navigation](Controls-&-Navigation)
 * [Features & Interface](Features-&-Interface)
   * [[Item Display Card|Feature:-Item-Display-Card]]
+  * [[Fitting Room|Feature: Fitting Room]]
   * [[Navigation Drawer|Feature: Slide‐out Navigation Drawer]]
   * [[Misc & Custom Sets|Feature:-Misc-&-Custom-Sets]]
   * [[Functional Tag Browser|Feature:-Functional-Tag-Browser]]
   * [[Collection & Wishlist Tracker|Feature:-Collection-&-Wishlist-Tracker]]
   * [[Container Auto-Collection|Feature: Container Auto‐Collection]]
   * [[Wishlist Highlights & Alerts|Feature:-Wishlist-Highlights-&-Alerts]]
-  * [[Fitting Room|Feature: Fitting Room]]
-* [Troubleshooting & Cache](Troubleshooting-&-Cache)
+ * [Troubleshooting & Cache](Troubleshooting-&-Cache)
 
 ---
 
