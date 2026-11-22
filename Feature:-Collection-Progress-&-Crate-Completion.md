@@ -1,4 +1,4 @@
-<img width="944" height="550" alt="CollectionProgress" src="https://github.com/user-attachments/assets/410830dc-36f7-4c56-b9c8-b101ef6bf687" />
+<img alt="CollectionProgress" src="https://github.com/user-attachments/assets/410830dc-36f7-4c56-b9c8-b101ef6bf687" style="max-width: 100%; height: auto;" />
 
 The **Collection Progress & Crate Completion** screen gives players a high-level dashboard of their server-wide catalog completion, completed armor sets, active wishlist count, and per-crate progress bars.
 
