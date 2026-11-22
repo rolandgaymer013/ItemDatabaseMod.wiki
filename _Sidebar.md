@@ -8,7 +8,7 @@
 * [Features & Interface](Features-&-Interface)
   * [[Item Display Card|Feature:-Item-Display-Card]]
   * [[Fitting Room|Feature: Fitting Room]]
-  * [[Side-by-Side Comparison |Feature:-Side-by-Side-Comparison]]
+  * [[Side-by-Side Comparison |Feature: Side‐by‐Side Comparison]]
   * [[Navigation Drawer|Feature: Slide‐out Navigation Drawer]]
   * [[Misc & Custom Sets|Feature:-Misc-&-Custom-Sets]]
   * [[Functional Tag Browser|Feature:-Functional-Tag-Browser]]
