@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/d611a990-df33-484a-9b25-1072561c7c2c" alt="side-by-side" style="max-width: 100%; height: auto;" />
+
 The **Side-by-Side Comparison** screen lets players evaluate two custom items or compare any candidate piece directly against their currently equipped loadout, displaying live attribute deltas and gained or lost passive traits.
 
 ## Comparison Panels & Controls
