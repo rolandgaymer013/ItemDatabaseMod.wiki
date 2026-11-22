@@ -24,6 +24,7 @@ The **BlossomCraft Item Database** mod is a client-side visual companion for Min
   * [[Misc & Custom Sets|Feature:-Misc-&-Custom-Sets]] — Vouchers, cosmetics, event prizes, and furniture pools.
   * [[Functional Tag Browser|Feature:-Functional-Tag-Browser]] — Tool, weapon, and equipment search across all crates.
   * [[Collection & Wishlist Tracker|Feature:-Collection-&-Wishlist-Tracker]] — Completion meters, crate tallies, and owned item logs.
+  * [[Collection Progress & Crate Completion:Feature: Collection Progress & Crate Completion]] — Global collectible counters, armor set totals, and crate progress bars.
   * [[Container Auto-Collection|Feature: Container Auto‐Collection]] — Batch-scan chests and shulkers with a button to auto-register owned items.
   * [[Wishlist Highlights & Alerts|Feature:-Wishlist-Highlights-&-Alerts]] — Gold slot borders in chests/AH and live chat drop alerts.
 - **[[Troubleshooting & Cache|Troubleshooting-&-Cache]]** — Texture caching, update alerts, and common client fixes.
