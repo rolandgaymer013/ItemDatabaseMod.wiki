@@ -19,7 +19,7 @@ The **BlossomCraft Item Database** mod is a client-side visual companion for Min
 
   * [[Item Display Card|Feature:-Item-Display-Card]] — Sprite rendering, hex color gradients, lore parsing, and stats.
   * [[Fitting Room|Feature:-Fitting-Room]] — 3D player model gear preview (`F` key), combined loadout stats, traits, and presets.
-  * [[Side-by-Side Comparison|Feature:Side-by-Side Comparison]] - Dual-item and equipped gear stat deltas, attribute comparisons, and trait gain/loss breakdowns.
+  * [[Side-by-Side Comparison|Feature:Side-by-Side Comparison]] - — Compare two items or equipped gear with live stat deltas.
   * [[Navigation Drawer|Feature: Slide‐out Navigation Drawer]] — Slide-out directory (`C` key) for seasonal, side, and misc crates.
   * [[Misc & Custom Sets|Feature:-Misc-&-Custom-Sets]] — Vouchers, cosmetics, event prizes, and furniture pools.
   * [[Functional Tag Browser|Feature:-Functional-Tag-Browser]] — Tool, weapon, and equipment search across all crates.
